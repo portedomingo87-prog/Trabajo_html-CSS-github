@@ -6,6 +6,7 @@
 
 body {
     border: 3px solid blue;
+    max-width: 100%;
 }
 
 h1 {
@@ -14,24 +15,8 @@ h1 {
     border: 1px solid brown;
     color: brown;
     background-color: gray;
-    border-radius: 20px;
-    padding: 8px;
-}
-
-.for {
-   text-align: center;
-   margin-bottom: 30px;
-}
-
-input {
-    margin: 2px;
-}
-
-button {
-    height: 25px;
-    border-radius: 6px;
-    border: 1px solid gray;
-    color: brown;
+    border-radius: 18px;
+    padding: 10px;
 }
 
 h2 {
@@ -41,24 +26,44 @@ h2 {
     color: brown;
 }
 
+.for {
+   text-align: center;
+   margin-bottom: 30px;
+}
+
+input {
+    margin: 2px;
+    padding: 3px;
+}
+
+button {
+    height: 25px;
+    border-radius: 6px;
+    border: 1px solid gray;
+    color: brown;
+    padding: 3px;
+}
+
 table {
     width: 60%;
-    min-width: 200px;
+    min-width: 500px;
     border-collapse: collapse;
-    margin-left: auto;
-    margin-right: auto;
-    margin-bottom: 40px;
+    margin: 0 auto;
 }
 
 .container {
-    overflow-x: auto;
     width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    margin-bottom: 40px;
+    -webkit-overflow-scrolling: touch;
 }
 
 th , td {
     padding: 10px;
     border: 1px solid black;
     text-align: center;
+    white-space: nowrap;
 }
 
 th {
@@ -87,6 +92,7 @@ td {
 p {
    margin: 30px;
    font-family: Arial, Helvetica, sans-serif;
+   line-height: 1.5;
 }
 
 .logo {
@@ -104,26 +110,6 @@ p {
     max-width: 100%;
 }
 
-/* Tablets */
-@media (max-width: 900px){
-
-    .logo img{
-        width: 45%;
-    }
-}
-
-/* Móviles */
-@media (max-width: 600px){
-
-    .logo {
-        flex-direction: column;
-    }
-
-    .logo img{
-        width: 90%;
-    }
-}
-
 h1:hover {
     color: white;
 }
@@ -138,10 +124,13 @@ h2:hover {
 
 .focun:hover{
     background-color: rgb(182, 39, 39);
+    color: white;
 }
 
 button:hover {
-    background-color: rgb(2, 199, 2);
+    background-color: #44bd32;
+    color: blue;
+    cursor: pointer;
 }
 
 .foro {
@@ -155,6 +144,7 @@ button:hover {
 .foro img{
     width: 50px;
     border-radius: 10px;
+    height: auto;
 }
 
 .nav {
@@ -186,4 +176,121 @@ a:hover {
 
 .final:hover{
     color: white;
+}
+
+
+/* Tablets */
+@media screen and (max-width: 900px) {
+
+h1 {
+    font-size: 26px;
+}
+
+.logo img {
+    width: 45%;
+}
+
+table {
+    width: 90%;
+}
+
+th, td {
+    padding: 8px;
+    font-size: 15px;
+}
+
+p {
+    font-size: 15px;
+}
+
+}
+
+/* Móviles */
+@media screen and (max-width: 600px) {
+
+/* Títulos */
+
+h1 {
+    font-size: 23px;
+    margin: 10px;
+}
+
+h2 {
+    font-size: 22px;
+    margin: 20px;
+}
+
+/* Formulario */
+
+.for {
+    padding: 10px;
+}
+
+input {
+    max-width: 90%;
+}
+
+/* TABLA RESPONSIVE */
+
+.container {
+    width: 100%;
+    overflow-x: auto;
+    padding: 0;
+    margin-bottom: 30px;
+}
+
+table {
+    width: 100%;
+    min-width: 500px;
+    margin: 0;
+}
+
+th, td {
+    padding: 8px;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+/* Imágenes principales */
+
+.logo {
+    flex-direction: column;
+    align-items: center;
+}
+
+.logo img {
+    width: 90%;
+}
+
+/* Párrafos */
+
+p {
+    margin: 15px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Imágenes pequeñas */
+
+.foro {
+    gap: 8px;
+}
+
+.foro img {
+    width: 40px;
+}
+
+/* Navegación */
+
+.nav {
+    padding: 10px;
+}
+
+/* Footer */
+
+.final {
+    font-size: 14px;
+    padding: 12px;
+}
+
 }
